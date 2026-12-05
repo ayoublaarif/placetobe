@@ -21,143 +21,241 @@ function on(date: string, slots: Slot[]): FreeClass[] {
   }))
 }
 
-const monday: Slot[] = [
-  ['10:00', 60, 'Sunrise Energy EN', 'Laura'],
-  ['18:00', 75, 'Strong Vinyasa', 'Michelle'],
-  ['19:35', 60, 'soft evening flow', 'Michelle'],
-  ['21:00', 45, 'Yin & Meditation', 'Eleonora'],
-]
-
-const tuesday: Slot[] = [
-  ['10:00', 60, 'Yoga für unteren Rücken', 'Lilly'],
-  ['17:00', 45, 'soft pilates', 'Lilly'],
-  ['17:45', 75, 'Prenatal Yoga'],
-  ['19:15', 75, 'Yoga für Anfänger', 'Yara'],
-  ['20:45', 45, 'Yin & Sound EN', 'Lilly'],
-]
-
-const wednesday: Slot[] = [
-  ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
-  ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
-  ['18:00', 75, 'Yin Reset', 'Denise'],
-  ['19:30', 60, 'Pilates Flow', 'Lilly'],
-  ['21:00', 45, 'Deep sleep sound bath', 'Hila'],
-]
-
-const thursday: Slot[] = [
-  ['10:30', 60, 'Yoga for flexibility', 'Lilly'],
-  ['12:00', 45, 'Sculpt Pilates', 'Lilly'],
-  ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
-  ['18:30', 75, 'Rücken & Faszien', 'Julia'],
-  ['20:00', 60, 'Yoga & Journaling -EN', 'Lea'],
-]
-
-const friday: Slot[] = [
-  ['08:00', 60, 'Yoga für Balance', 'Alena'],
-  ['17:00', 45, 'Rücken und Nacken Yoga', 'Lea'],
-  ['18:15', 60, 'Pilates Flow', 'Lilly'],
-  ['19:15', 45, 'DEEP STRETCH, GROUND & FLOW', 'Jenny'],
-  ['20:00', 45, 'sound healing: unwind and restore', 'Hila'],
-]
-
-const saturday: Slot[] = [
-  ['10:00', 75, 'Rücken Power Flow', 'Rebekka'],
-  ['11:30', 45, 'mindful stretching', 'Lilly'],
-  ['16:15', 45, 'Pilates mobility flow DE'],
-  ['17:30', 60, 'Aquarell Kunstworkshop free flow', 'Lilly'],
-  ['18:15', 105, 'Yoga Art and Chill', 'Lilly'],
-  ['19:00', 60, 'Slow flow', 'Lilly'],
-  ['20:15', 60, 'Chakra balancing Yin Yoga', 'Lilly'],
-]
-
-const sunday: Slot[] = [
-  ['11:00', 75, 'Slow flow with Aroma and Tea', 'Ritika'],
-  ['16:00', 135, 'TEE und KUNST Aquarell Malerei event', 'Lilly'],
-  ['18:30', 75, 'Reset & Recharge', 'Ulrike'],
-  ['20:00', 60, 'Vin to Yin Yoga', 'Lilly'],
-]
-
-export const freeMonthLabel = 'November 2026'
+export const freeMonthLabel = 'December 2026'
 
 export const freeClasses: FreeClass[] = [
-  ...on('2026-11-02', [
-    ['10:00', 60, 'Sunrise Energy EN', 'Laura'],
-    ['18:00', 75, 'Strong Vinyasa', 'Lilly'],
-    ['19:35', 60, 'soft evening flow', 'Lilly'],
+  ...on('2026-12-01', [
+    ['16:30', 60, 'feel good vinyasa', 'Lilly'],
+    ['18:00', 45, 'Pilates Flow', 'Yara'],
+    ['19:00', 60, 'Aroma Yoga for stress relief', 'Lilly'],
   ]),
-  ...on('2026-11-03', [
-    ['10:00', 60, 'Yoga für unteren Rücken', 'Lilly'],
-    ['17:00', 45, 'soft pilates', 'Lilly'],
-    ['18:00', 60, 'Back and shoulder Yoga', 'Lilly'],
-  ]),
-  ...on('2026-11-04', [
+  ...on('2026-12-02', [
     ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
     ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
-    ['18:00', 75, 'Yin Reset', 'Lilly'],
+    ['18:00', 75, 'Yin Reset', 'Denise'],
+    ['19:30', 60, 'Pilates Flow', 'Lilly'],
   ]),
-  ...on('2026-11-05', thursday),
-  ...on('2026-11-06', [
-    ['17:00', 45, 'Rücken und Nacken Yoga', 'Lilly'],
-    ['18:15', 60, 'Pilates Flow', 'Lilly'],
-    ['20:00', 45, 'sound healing: unwind and restore', 'Lilly'],
+  ...on('2026-12-03', [
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
+    ['18:30', 75, 'Rücken & Faszien', 'Maria'],
   ]),
-  ...on('2026-11-07', [
-    ['10:00', 75, 'Rücken Power Flow', 'Lilly'],
+  ...on('2026-12-04', [
+    ['08:00', 60, 'Yoga für Balance', 'Alena'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['14:15', 60, 'self care yoga', 'Lilly'],
+    ['17:30', 60, 'Pilates', 'Sanja'],
+  ]),
+  ...on('2026-12-05', [
+    ['10:00', 75, 'Rücken Power Flow', 'Rebekka'],
     ['11:30', 45, 'mindful stretching', 'Lilly'],
-    ['18:15', 105, 'Yoga Art and Chill', 'Lilly'],
+    ['14:00', 120, 'Yoga Art and Chill', 'Lilly'],
+    ['16:30', 90, 'Weihnachtskarten selber basteln', 'Lilly'],
   ]),
-  ...on('2026-11-08', [
+  ...on('2026-12-06', [
+    ['11:00', 75, 'Slow flow with Aroma and Tea', 'Ritika'],
+    ['13:30', 180, 'RE:ALIGN – End of Year Yoga & Coaching', 'Lea'],
     ['18:30', 75, 'Reset & Recharge', 'Ulrike'],
+    ['20:00', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
   ]),
-  ...on('2026-11-09', monday),
-  ...on('2026-11-10', [
-    ['10:00', 60, 'Yoga für unteren Rücken', 'Lilly'],
-    ['17:45', 75, 'Prenatal Yoga'],
-    ['19:15', 75, 'Yoga für Anfänger', 'Yara'],
+  ...on('2026-12-07', [
+    ['10:00', 60, 'Sunrise Energy EN', 'Laura'],
+    ['12:00', 45, 'yogalates', 'Lilly'],
+    ['18:00', 75, 'feel good flow', 'Michelle'],
+    ['19:35', 60, 'soft evening flow', 'Michelle'],
+    ['21:00', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-08', [
+    ['10:00', 60, 'lower back yoga', 'Lilly'],
+    ['16:30', 60, 'feel good vinyasa', 'Lilly'],
+    ['18:00', 45, 'Pilates Flow', 'Yara'],
+    ['19:00', 60, 'Aroma Yoga for stress relief', 'Yara'],
     ['20:45', 45, 'Yin & Sound EN', 'Lilly'],
   ]),
-  ...on('2026-11-11', wednesday),
-  ...on('2026-11-12', thursday),
-  ...on('2026-11-13', [
+  ...on('2026-12-09', [
+    ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
+    ['14:00', 60, 'Ganzkörper Yoga', 'Lilly'],
+    ['16:00', 45, 'Stress melt', 'Lilly'],
+    ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
+    ['18:00', 75, 'Yin Reset', 'Denise'],
+    ['19:30', 60, 'Pilates Flow', 'Lilly'],
+    ['21:00', 45, 'Deep sleep sound bath', 'Hila'],
+  ]),
+  ...on('2026-12-10', [
+    ['10:30', 60, 'Yoga for flexibility', 'Lilly'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['16:00', 60, 'feel good vinyasa', 'Lilly'],
+    ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
+    ['18:30', 75, 'Rücken & Faszien', 'Julia'],
+    ['20:00', 60, 'Yoga & Journaling', 'Lea'],
+  ]),
+  ...on('2026-12-11', [
     ['08:00', 60, 'Yoga für Balance', 'Alena'],
-    ['17:00', 45, 'Rücken und Nacken Yoga', 'Lea'],
-    ['18:15', 60, 'Pilates Flow', 'Lilly'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['14:15', 60, 'self care yoga', 'Lilly'],
+    ['15:30', 60, 'Happy heart healthy back', 'Lilly'],
+    ['17:30', 60, 'Pilates', 'Sanja'],
+    ['18:45', 60, 'yoga for stress and anxiety relief', 'Lea'],
     ['20:00', 45, 'sound healing: unwind and restore', 'Hila'],
   ]),
-  ...on('2026-11-14', saturday),
-  ...on('2026-11-15', sunday.slice(1)),
-  ...on('2026-11-16', monday),
-  ...on('2026-11-17', tuesday),
-  ...on('2026-11-18', wednesday),
-  ...on('2026-11-19', thursday),
-  ...on('2026-11-20', friday),
-  ...on('2026-11-21', saturday),
-  ...on('2026-11-22', sunday),
-  ...on('2026-11-23', monday),
-  ...on('2026-11-24', tuesday),
-  ...on('2026-11-25', wednesday),
-  ...on('2026-11-26', thursday),
-  ...on('2026-11-27', friday),
-  ...on('2026-11-28', [
+  ...on('2026-12-12', [
     ['10:00', 75, 'Rücken Power Flow', 'Rebekka'],
-    ['11:30', 60, 'Vin to Yin Yoga', 'Lilly'],
     ['11:30', 45, 'mindful stretching', 'Lilly'],
-    ['16:15', 45, 'Pilates mobility flow DE'],
-    ['17:30', 60, 'Aquarell Kunstworkshop free flow', 'Lilly'],
-    ['18:15', 105, 'Yoga Art and Chill', 'Lilly'],
-    ['19:00', 60, 'Slow flow', 'Lilly'],
-    ['20:15', 60, 'Chakra balancing Yin Yoga', 'Lilly'],
+    ['14:00', 120, 'Yoga Art and Chill', 'Lilly'],
+    ['16:30', 90, 'Weihnachtskarten selber basteln', 'Lilly'],
   ]),
-  ...on('2026-11-29', sunday),
-  ...on('2026-11-30', monday),
+  ...on('2026-12-13', [
+    ['11:00', 75, 'Slow flow with Aroma and Tea', 'Ritika'],
+    ['16:00', 300, 'cozy creative christmas market', 'Lilly'],
+    ['20:00', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
+  ]),
+  ...on('2026-12-14', [
+    ['10:00', 60, 'Sunrise Energy EN', 'Laura'],
+    ['12:00', 45, 'yogalates', 'Lilly'],
+    ['18:00', 75, 'feel good flow', 'Michelle'],
+    ['19:35', 60, 'soft evening flow', 'Michelle'],
+    ['21:00', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-15', [
+    ['10:00', 60, 'lower back yoga', 'Lilly'],
+    ['16:30', 60, 'feel good vinyasa', 'Lilly'],
+    ['18:00', 45, 'Pilates Flow', 'Yara'],
+    ['19:00', 60, 'Aroma Yoga for stress relief', 'Yara'],
+    ['20:45', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-16', [
+    ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
+    ['14:00', 60, 'Ganzkörper Yoga', 'Lilly'],
+    ['16:00', 45, 'Stress melt', 'Lilly'],
+    ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
+    ['18:00', 75, 'Yin Reset', 'Denise'],
+    ['19:30', 60, 'Pilates Flow', 'Lilly'],
+    ['21:00', 45, 'Deep sleep sound bath'],
+  ]),
+  ...on('2026-12-17', [
+    ['10:30', 60, 'Yoga for flexibility', 'Lilly'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['16:00', 60, 'feel good vinyasa', 'Lilly'],
+    ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
+    ['18:30', 75, 'Rücken & Faszien', 'Julia'],
+    ['20:00', 60, 'Yoga & Journaling', 'Lea'],
+  ]),
+  ...on('2026-12-18', [
+    ['08:00', 60, 'Yoga für Balance', 'Alena'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['14:15', 60, 'self care yoga', 'Lilly'],
+    ['15:30', 60, 'Happy heart healthy back', 'Lilly'],
+    ['17:30', 60, 'Pilates', 'Sanja'],
+    ['18:45', 60, 'yoga for stress and anxiety relief', 'Lea'],
+    ['20:00', 45, 'sound healing: unwind and restore'],
+  ]),
+  ...on('2026-12-19', [
+    ['10:00', 75, 'Rücken Power Flow', 'Rebekka'],
+    ['11:30', 45, 'mindful stretching', 'Lilly'],
+    ['11:30', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
+    ['14:00', 120, 'Yoga Art and Chill', 'Lilly'],
+    ['16:15', 45, 'Pilates mobility flow DE'],
+    ['16:30', 90, 'tea and paint + 10€', 'Lilly'],
+    ['17:30', 60, 'Aquarell Kunstworkshop free flow', 'Lilly'],
+  ]),
+  ...on('2026-12-20', [
+    ['11:00', 75, 'Slow flow with Aroma and Tea', 'Ritika'],
+    ['18:30', 75, 'Reset & Recharge', 'Ulrike'],
+    ['20:00', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
+  ]),
+  ...on('2026-12-21', [
+    ['10:00', 60, 'Sunrise Energy EN', 'Sophie'],
+    ['12:00', 45, 'yogalates', 'Lilly'],
+    ['18:00', 75, 'feel good flow', 'Michelle'],
+    ['19:35', 60, 'soft evening flow', 'Michelle'],
+    ['21:00', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-22', [
+    ['10:00', 60, 'lower back yoga', 'Lilly'],
+    ['16:30', 60, 'feel good vinyasa', 'Lilly'],
+    ['18:00', 45, 'Pilates Flow', 'Yara'],
+    ['19:00', 60, 'Aroma Yoga for stress relief', 'Yara'],
+    ['20:45', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-23', [
+    ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
+    ['14:00', 60, 'Ganzkörper Yoga', 'Lilly'],
+    ['16:00', 45, 'Stress melt', 'Lilly'],
+    ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
+    ['18:00', 75, 'Yin Reset', 'Denise'],
+    ['19:30', 60, 'Pilates Flow', 'Lilly'],
+    ['21:00', 45, 'Deep sleep sound bath'],
+  ]),
+  ...on('2026-12-24', [
+    ['10:30', 60, 'Yoga for flexibility', 'Lilly'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['16:00', 60, 'feel good vinyasa', 'Lilly'],
+    ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
+    ['18:30', 75, 'Rücken & Faszien', 'Julia'],
+    ['20:00', 60, 'Yoga & Journaling', 'Lea'],
+  ]),
+  ...on('2026-12-25', [
+    ['08:00', 60, 'Yoga für Balance', 'Alena'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['14:15', 60, 'self care yoga', 'Lilly'],
+    ['15:30', 60, 'Happy heart healthy back', 'Lilly'],
+    ['17:30', 60, 'Pilates', 'Sanja'],
+    ['18:45', 60, 'yoga for stress and anxiety relief', 'Lea'],
+    ['20:00', 45, 'sound healing: unwind and restore'],
+  ]),
+  ...on('2026-12-26', [
+    ['10:00', 75, 'Rücken Power Flow', 'Rebekka'],
+    ['11:30', 45, 'mindful stretching', 'Lilly'],
+    ['11:30', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
+    ['14:00', 120, 'Yoga Art and Chill', 'Lilly'],
+    ['16:15', 45, 'Pilates mobility flow DE'],
+    ['16:30', 90, 'tea and paint + 10€', 'Lilly'],
+    ['17:30', 60, 'Aquarell Kunstworkshop free flow', 'Lilly'],
+  ]),
+  ...on('2026-12-27', [
+    ['11:00', 75, 'Slow flow with Aroma and Tea', 'Ritika'],
+    ['18:30', 75, 'Reset & Recharge', 'Ulrike'],
+    ['20:00', 60, 'Yin Yoga Deep Stretch', 'Lilly'],
+  ]),
+  ...on('2026-12-28', [
+    ['10:00', 60, 'Sunrise Energy EN', 'Sophie'],
+    ['12:00', 45, 'yogalates', 'Lilly'],
+    ['18:00', 75, 'feel good flow', 'Michelle'],
+    ['19:35', 60, 'soft evening flow', 'Michelle'],
+    ['21:00', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-29', [
+    ['10:00', 60, 'lower back yoga', 'Lilly'],
+    ['16:30', 60, 'feel good vinyasa', 'Lilly'],
+    ['18:00', 45, 'Pilates Flow', 'Yara'],
+    ['19:00', 60, 'Aroma Yoga for stress relief', 'Yara'],
+    ['20:45', 45, 'Yin & Sound EN', 'Lilly'],
+  ]),
+  ...on('2026-12-30', [
+    ['07:00', 45, 'Power Yoga Arms & Core', 'Alena'],
+    ['14:00', 60, 'Ganzkörper Yoga', 'Lilly'],
+    ['16:00', 45, 'Stress melt', 'Lilly'],
+    ['17:00', 45, 'Schultern & Nacken Yoga', 'Lilly'],
+    ['18:00', 75, 'Yin Reset', 'Denise'],
+    ['19:30', 60, 'Pilates Flow', 'Lilly'],
+    ['21:00', 45, 'Deep sleep sound bath'],
+  ]),
+  ...on('2026-12-31', [
+    ['10:30', 60, 'Yoga for flexibility', 'Lilly'],
+    ['12:00', 45, 'Pilates energy boost', 'Lilly'],
+    ['16:00', 60, 'feel good vinyasa', 'Lilly'],
+    ['17:15', 60, 'Pilates mobility flow', 'Lilly'],
+    ['18:30', 75, 'Rücken & Faszien', 'Julia'],
+    ['20:00', 60, 'Yoga & Journaling', 'Lea'],
+  ]),
 ]
 
 export const freeWeeks: string[][] = [
-  ['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-08'],
-  ['2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-14', '2026-11-15'],
-  ['2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22'],
-  ['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28', '2026-11-29'],
-  ['2026-11-30'],
+  ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06'],
+  ['2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13'],
+  ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20'],
+  ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'],
+  ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31'],
 ]
 
 function utcDate(date: string) {
