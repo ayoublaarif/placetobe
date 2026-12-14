@@ -20,9 +20,18 @@
       </div>
 
       <div class="intro">
-        <h1>Yoga, Kunst und Zeit für Dich</h1>
+        <h1>Alles geschafft. Jetzt runterkommen.</h1>
         <a class="book book-lg" href="https://www.eversports.de/org/widget/ef5c9de3-75b4-40c1-9907-032896c0992e?venueId=ceda3334-1691-4841-9369-794e50c4945e">Jetzt buchen</a>
       </div>
+    </section>
+
+    <section class="studio" aria-label="Studio">
+      <img
+        src="/images/special-code-studio.jpg"
+        width="992"
+        height="558"
+        alt="The studio, with mats laid out toward the front of the room."
+      >
     </section>
 
     <!-- USC Banner
@@ -186,6 +195,23 @@ onMounted(() => {
   flex-direction: column;
   align-items: center;
   gap: 88px;
+}
+
+.studio {
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  padding-inline: 120px;
+}
+
+.studio img {
+  display: block;
+  width: 100%;
+  max-width: 992px;
+  height: auto;
+  aspect-ratio: 992 / 558;
+  object-fit: cover;
+  border-radius: 56px;
 }
 
 .usc-banner {
@@ -603,10 +629,25 @@ h2 {
 }
 
 @media (max-width: 839px) {
+
+
   .page {
     gap: 104px;
     padding-top: 0;
   }
+
+  
+  .studio {
+    padding-inline: 16px;
+}
+
+.studio img {
+  width: 96%;
+  height: 480px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 32px;
+}
 
   .hero {
     box-sizing: border-box;
