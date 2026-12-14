@@ -25,6 +25,7 @@
       </div>
     </section>
 
+    <!-- USC Banner
     <section class="usc-banner" aria-labelledby="usc-banner-title">
       <div class="usc-title">
         <div class="usc-heading">
@@ -43,7 +44,8 @@
         </div>
         <a class="book book-lg" href="https://urbansportsclub.com/en/venues/place-to-be-yoga-and-art-studio">Check in mit Urban Sports</a>
       </div>
-    </section>
+    </section> 
+    -->
 
     <section id="angebote" class="offers">
       <h2>Angebote zur Eröffnung</h2>
